@@ -1,0 +1,93 @@
+body {
+  font-family: Arial;
+
+  background: linear-gradient(to right, #60a5fa, #f472b6);
+
+  padding: 40px;
+}
+
+
+.box {
+  background: white;
+
+  max-width: 400px;
+
+  margin: auto;
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+
+.car {
+  width: 120px;
+
+  margin-bottom: 10px;
+}
+
+h1 {
+  color: #2563eb;
+
+  margin-bottom: 20px;
+}
+
+
+label {
+  display: block;
+
+  text-align: left;
+
+  margin-top: 10px;
+
+  font-weight: bold;
+
+  color: #444;
+}
+
+
+input {
+  width: 100%;
+
+  padding: 10px;
+
+  margin-top: 5px;
+
+  margin-bottom: 15px;
+
+  border: 2px solid #93c5fd;
+
+  border-radius: 10px;
+}
+
+
+button {
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+
+h2 {
+  margin-top: 20px;
+
+  color: #16a34a;
+}
